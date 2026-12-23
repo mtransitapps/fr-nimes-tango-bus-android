@@ -1,9 +1,48 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "AERO",
+            "route_id": 1051815
+        },
+        {
+            "route_short_name": "NMAR",
+            "route_id": 14130118
+        },
+        {
+            "route_short_name": "NNO",
+            "route_id": 141415
+        },
+        {
+            "route_short_name": "NRCN",
+            "route_id": 14180314
+        }
+    ],
     "default_route_long_name_enabled": true,
+    "route_long_name_cleaners": [
+        {
+            "regex": "(Sainte|Saint|St)(\\s*-\\s*|\\s+)",
+            "ignore_case": true,
+            "replacement": "St-"
+        }
+    ],
     "direction_finder_enabled": true,
+    "trip_id_cleanup_regex": "[A-Z]+\\d{4}-[A-Z]_[A-Z]+\\d{2}-",
     "trip_headsign_remove_via": true,
-    "trip_headsign_cleaners": [],
-    "stop_name_cleaners": []
+    "trip_headsign_cleaners": [
+        {
+            "regex": "(Sainte|Saint|St)(\\s*-\\s*|\\s+)",
+            "ignore_case": true,
+            "replacement": "St-"
+        }
+    ],
+    "use_stop_id_hash_code": true,
+    "stop_name_cleaners": [
+        {
+            "regex": "(Sainte|Saint|St)(\\s*-\\s*|\\s+)",
+            "ignore_case": true,
+            "replacement": "St-"
+        }
+    ]
 }
